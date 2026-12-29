@@ -1,7 +1,7 @@
 # Taein Yong (용태인)
 
 **Researcher, AI & Big Data Lab, The Seoul Institute**  
-AIoT · Human-Robot Interaction · Real-world AI
+
 
 [Website](https://yongtaein.github.io) · [Email](mailto:k62570@gmail.com) · [Medium](https://medium.com/@App1e_pie) · [Tistory](https://put-idea.tistory.com/)
 
@@ -13,9 +13,7 @@ My research is about AIoT systems that operate in the real world. I want to take
 
 ## Research interests
 
-- **Expertise:** Real-world AI deployment, AIoT and industrial IoT systems, human-robot interaction
-- **Applications:** Unmanned vehicle interfaces, smart metering, digital twin
-- **Current direction:** Applying AI to real-world IoT services and robots (on-device and embedded AI)
+Applied Machine Learning · Artificial Intelligence of Things (AIoT) · Robotic Systems · Human‑Robot Interaction
 
 ## News
 
