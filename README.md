@@ -9,7 +9,7 @@ AIoT · Human-Robot Interaction · Real-world AI
 
 I am a researcher at the AI & Big Data Lab of The Seoul Institute, where I apply AI and data analysis to policy research for Seoul. I received my M.S. from Sejong University, where I was lab leader at the Autonomous Intelligence Systems Lab (AISL), advised by Prof. Jaeho Kim.
 
-My research is about AIoT systems that operate in the real world: battery life prediction for IoT devices, industrial IoT systems that warn workers of danger, and context-aware and gesture-based interfaces for robots and drones. I want to take AI models out of the lab and into real systems, by writing the software, deploying it on actual hardware, and measuring how it performs in the field.
+My research is about AIoT systems that operate in the real world. I want to take AI models out of the lab and into real systems, by writing the software, deploying it on actual hardware, and measuring how it performs in the field.
 
 ## Research interests
 
