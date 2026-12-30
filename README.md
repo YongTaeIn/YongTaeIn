@@ -17,7 +17,7 @@ Applied Machine Learning · Artificial Intelligence of Things (AIoT) · Robotic 
 
 ## News
 
-- **Dec 2026:** Received a team commendation from the President of The Seoul Institute as a member of the AX (AI Transformation) Group (Best Award, Administrative and Management Innovation).
+- **Dec 2026:** Received the President's Commendation from The Seoul Institute as a member of the AX (AI Transformation) Group (Best Award, Team).
 - **Apr 2026:** Joined the AI & Big Data Lab at The Seoul Institute as a researcher.
 - **Feb 2026:** Our paper on [collision prevention in worksites](https://ieeexplore.ieee.org/abstract/document/11454180/) was presented at ICAIIC 2026 (oral).
 - **Aug 2025:** Our patent on [predicting the lifetime of primary batteries](https://doi.org/10.8080/1020230185343) was registered in Korea.
@@ -134,7 +134,7 @@ B.S., transferred from Hankyong National University (2017 - 2021)
 ## Awards
 
 - **Best Award, Administrative and Management Innovation (Team Award)**, Dec 2026  
-  Commendation from the President of The Seoul Institute. Member of the AX (AI Transformation) Group
+  President's Commendation, The Seoul Institute. Member of the AX (AI Transformation) Group
 - **Silver Prize, 1st AI Drone Competition**, Mar 2024  
   Intosky. Team member, marker-based path planning
 - **Best User App Prize, 6th Mobius International Developer Competition**, Nov 2022  
