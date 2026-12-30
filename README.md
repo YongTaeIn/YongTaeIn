@@ -131,7 +131,7 @@ B.S., transferred from Hankyong National University (2017 - 2021)
 | Apr 2022 - Dec 2023 | **Intelligent Radar Sensor and Operation Platform for Logistics AGVs**<br>물체 자동인식 카운팅 기능을 갖는 생산물류 현장 AGV에 적용가능한 지능 내장형 레이더 센서 및 시스템 운용 플랫폼 개발 | AISL, Sejong University |
 | Apr 2022 - Dec 2023 | **Federated Object Composition and Data Processing for Intelligent Digital Twins**<br>지능형 디지털 트윈 연합 객체 구성 및 데이터 프로세싱 기술 개발 | AISL, Sejong University |
 
-## Awards
+## Awards & Honors
 
 - **Best Award, Administrative and Management Innovation (Team Award)**, Dec 2026  
   President's Commendation, The Seoul Institute. Member of the AX (AI Transformation) Group
